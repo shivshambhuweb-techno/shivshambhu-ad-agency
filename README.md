@@ -10,6 +10,9 @@ This project is separate from the `shivshambhu-website` repository.
 | `index.html` | All page content and SEO metadata |
 | `css/styles.css` | Design system and responsive layout |
 | `js/main.js` | Menu, hoarding preview, animation pause, floating button |
+| `gallery.html` | Creative portfolio and gallery page (filters, lightbox, video showcase) |
+| `css/gallery.css`, `js/gallery.js` | Gallery styles and behaviour |
+| `assets/gallery/` | 14 demo images (`images/full`, `images/thumbs`) and 5 MP4 videos with poster images (`videos/`) |
 | `assets/` | Favicon, social sharing image, self-hosted fonts (OFL licences included) |
 | `404.html`, `sitemap.xml`, `.nojekyll` | GitHub Pages support |
 
@@ -49,3 +52,8 @@ For a custom domain or a different account or repository name, update the addres
 
 The showcase uses invented businesses and is labelled as demonstration concepts.
 Add client work, testimonials or results only when they are real and you have permission.
+
+## Gallery content
+
+Every piece in the gallery is a Concept Project made for a fictional brand and is labelled as such,
+in the page and inside each image or video. The videos are silent motion graphics rendered as H.264 MP4 files.

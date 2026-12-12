@@ -110,6 +110,7 @@ a { color: inherit; }
 /* Showcase: all artwork is CSS and inline SVG */
 .works { display: grid; gap: 40px 24px; }
 .work { display: flex; flex-direction: column; min-width: 0; }
+.more { margin-top: 48px; }
 figcaption { margin-top: 14px; font-size: .95rem; }
 figcaption strong { display: block; font-size: 1.05rem; }
 .art { container-type: inline-size; position: relative; overflow: hidden; border-radius: 6px; }
