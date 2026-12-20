@@ -238,3 +238,11 @@ footer { background: var(--plum); color: var(--paper); padding-block: 56px 100px
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .pause { display: none !important; }
 }
+
+/* Creative Studio teaser (homepage) */
+.teaser { background: var(--leaf); color: var(--paper); padding-block: clamp(48px, 6vw, 80px); }
+.teaser-grid { display: grid; gap: 28px; align-items: center; }
+.teaser h2 { font-size: clamp(2.2rem, 4.6vw, 3.6rem); }
+.teaser .lead { margin-top: 14px; }
+.teaser .actions { margin-top: 0; }
+@media (min-width: 960px) { .teaser-grid { grid-template-columns: 1.4fr 1fr; gap: 64px; } }
